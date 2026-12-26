@@ -136,7 +136,7 @@ a.pickup:hover{background:#fff;color:var(--ink)}
   <div class="gallery">
     <div class="main"><img id="cap-main" src="images/merch/cap-black.jpg" alt="כובע 1OF STUDIO שחור עם רקמת ג׳ירפה"></div>
     <div class="thumbs" id="thumbs"></div>
-    <div class="detail"><img id="cap-side" src="images/merch/cap-side-black.jpg" alt="רקמת 1OF STUDIO בצד הכובע"><span>רקמת 1OF STUDIO בצד הכובע</span></div>
+    <button type="button" class="detail" id="cap-swap"><img id="cap-side" src="images/merch/cap-side-black.jpg" alt="רקמת 1OF STUDIO בצד הכובע"><span id="cap-sidecap">רקמת 1OF STUDIO בצד הכובע</span></button>
   </div>
   <div class="info">
     <h2>כובע ג׳ירפה</h2>
@@ -204,10 +204,12 @@ a.pickup:hover{background:#fff;color:var(--ink)}
   const th=document.getElementById('thumbs'),sw=document.getElementById('swatches');
   th.innerHTML=caps.map(c=>`<button type="button" data-c="${c.id}" aria-label="${c.name}"><img src="images/merch/cap-${c.id}.jpg" alt=""></button>`).join('');
   sw.innerHTML=caps.map(c=>`<button type="button" data-c="${c.id}" aria-label="${c.name}" style="background:${c.hex}"></button>`).join('');
+  let capSide=false,capCur='black';
+  document.getElementById('cap-swap').addEventListener('click',()=>{capSide=!capSide;pick(capCur);});
   function pick(id){
     const c=caps.find(x=>x.id===id);if(!c)return;
-    main.src='images/merch/cap-'+c.id+'.jpg';main.alt='כובע 1OF STUDIO '+c.name+' עם רקמת ג׳ירפה';
-    nm.textContent=c.name;document.getElementById('cap-side').src='images/merch/cap-side-'+c.id+'.jpg';
+    capCur=c.id;const fr='images/merch/cap-'+c.id+'.jpg',sd='images/merch/cap-side-'+c.id+'.jpg';main.src=capSide?sd:fr;main.alt='כובע 1OF STUDIO '+c.name+' עם רקמת ג׳ירפה';
+    nm.textContent=c.name;document.getElementById('cap-side').src=capSide?fr:sd;document.getElementById('cap-sidecap').textContent=capSide?'לחזית הכובע':'רקמת 1OF STUDIO בצד הכובע';
     document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===id));
   }
   document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pick(b.dataset.c);});
