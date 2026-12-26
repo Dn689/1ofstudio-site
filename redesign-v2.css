@@ -10,6 +10,9 @@ em{font-style:normal !important;color:inherit !important}
 nav{padding:1rem 3rem;background:#fff;border-bottom:1px solid var(--bark)}
 .nav-logo img{height:34px !important;mix-blend-mode:normal;filter:none}
 .nav-links{gap:2.2rem}
+.nav-logo{flex-shrink:0;margin-left:1.5rem}
+.nav-name-link{text-decoration:none;color:var(--bark)}
+.nav-name{font-family:'Assistant','Heebo',sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:0;line-height:1;white-space:nowrap;color:var(--bark)}
 .nav-links a{font-size:.9rem;letter-spacing:0;text-transform:none;color:var(--bark);font-weight:600;position:relative}
 .nav-links a::after{content:'';position:absolute;right:0;bottom:-4px;height:1px;width:0;background:var(--bark);transition:width .25s}
 .nav-links a:hover::after{width:100%}
@@ -114,3 +117,4 @@ nav{padding:1rem 3rem;background:#fff;border-bottom:1px solid var(--bark)}
 .wa-fab{position:fixed;bottom:22px;left:22px;z-index:200;display:flex;align-items:center;gap:.5rem;background:var(--bark);color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:.75rem 1.1rem;border:1px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .wa-fab:hover{background:#fff;color:var(--bark);border-color:var(--bark)}
 @media (max-width:600px){.wa-fab span{display:none}.wa-fab{padding:.8rem}}
+@media (max-width:900px){.nav-name{font-size:1.05rem}.nav-logo{margin-left:.9rem}}
