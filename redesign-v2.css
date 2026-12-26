@@ -109,3 +109,8 @@ nav{padding:1rem 3rem;background:#fff;border-bottom:1px solid var(--bark)}
 @media (max-width:900px){.hero-word{font-size:11.2vw;padding:1.4rem 0 1.2rem}}
 .hero-word{text-align:center;font-size:clamp(2.4rem,10.4vw,11rem)}
 @media (max-width:900px){.hero-word{font-size:10vw}}
+.about-ctas{display:flex;flex-direction:column;align-items:flex-start;gap:1rem;margin-top:2.4rem}
+.link-arrow.light{color:#fff;border-bottom-color:#fff}
+.wa-fab{position:fixed;bottom:22px;left:22px;z-index:200;display:flex;align-items:center;gap:.5rem;background:var(--bark);color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:.75rem 1.1rem;border:1px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.wa-fab:hover{background:#fff;color:var(--bark);border-color:var(--bark)}
+@media (max-width:600px){.wa-fab span{display:none}.wa-fab{padding:.8rem}}
