@@ -114,3 +114,11 @@ nav{padding:1rem 3rem;background:#fff;border-bottom:1px solid var(--bark)}
 .wa-fab{position:fixed;bottom:22px;left:22px;z-index:200;display:flex;align-items:center;gap:.5rem;background:var(--bark);color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:.75rem 1.1rem;border:1px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .wa-fab:hover{background:#fff;color:var(--bark);border-color:var(--bark)}
 @media (max-width:600px){.wa-fab span{display:none}.wa-fab{padding:.8rem}}
+
+/* name instead of logo in the nav */
+.nav-name{font-family:'Assistant',sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:0;color:var(--bark);text-decoration:none;white-space:nowrap}
+@media (max-width:600px){
+  nav#nav{flex-wrap:wrap;row-gap:.5rem;padding:.8rem 1rem}
+  nav#nav .nav-links{width:100% !important;flex:0 0 100% !important;max-width:100% !important;overflow-x:auto;justify-content:flex-start;gap:1rem;scrollbar-width:none;padding-bottom:2px}
+  nav#nav .nav-links::-webkit-scrollbar{display:none}
+}
