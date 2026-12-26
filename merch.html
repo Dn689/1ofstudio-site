@@ -133,7 +133,7 @@ a.pickup:hover{background:#fff;color:var(--ink)}
   <div class="gallery">
     <div class="main"><img id="cap-main" src="images/merch/cap-black.jpg" alt="כובע 1OF STUDIO שחור עם רקמת ג׳ירפה"></div>
     <div class="thumbs" id="thumbs"></div>
-    <div class="detail"><img src="images/merch/detail-cap-side.jpg" alt="רקמת 1OF STUDIO בצד הכובע"><span>רקמת 1OF STUDIO בצד הכובע</span></div>
+    <div class="detail"><img id="cap-side" src="images/merch/cap-side-black.jpg" alt="רקמת 1OF STUDIO בצד הכובע"><span>רקמת 1OF STUDIO בצד הכובע</span></div>
   </div>
   <div class="info">
     <h2>כובע ג׳ירפה</h2>
@@ -204,7 +204,7 @@ a.pickup:hover{background:#fff;color:var(--ink)}
   function pick(id){
     const c=caps.find(x=>x.id===id);if(!c)return;
     main.src='images/merch/cap-'+c.id+'.jpg';main.alt='כובע 1OF STUDIO '+c.name+' עם רקמת ג׳ירפה';
-    nm.textContent=c.name;
+    nm.textContent=c.name;document.getElementById('cap-side').src='images/merch/cap-side-'+c.id+'.jpg';
     document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===id));
   }
   document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pick(b.dataset.c);});
