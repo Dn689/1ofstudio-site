@@ -105,3 +105,7 @@ nav{padding:1rem 3rem;background:#fff;border-bottom:1px solid var(--bark)}
 .hero-word{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:-.045em;font-size:clamp(3.6rem,13.6vw,14rem);line-height:.92}
 @media (max-width:900px){.hero-word{font-size:15.5vw}}
 .hero{padding-bottom:0}.hero-word{border-bottom:none}.about{border-top:1px solid var(--bark)}
+.hero-word{font-family:'Michroma',sans-serif;font-weight:400;letter-spacing:-.02em;font-size:clamp(2.6rem,11.4vw,12rem);line-height:1;padding:2.4rem 0 2rem}
+@media (max-width:900px){.hero-word{font-size:11.2vw;padding:1.4rem 0 1.2rem}}
+.hero-word{text-align:center;font-size:clamp(2.4rem,10.4vw,11rem)}
+@media (max-width:900px){.hero-word{font-size:10vw}}
