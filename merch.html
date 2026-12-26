@@ -38,9 +38,9 @@ body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 'Assistant'
 a{color:inherit}
 nav{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,4vw,3rem);border-bottom:1px solid var(--ink);direction:ltr}
 .nav-name{font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--ink);white-space:nowrap}
-nav img{height:44px;width:auto;display:block}
-nav .links{display:flex;gap:1.6rem;direction:rtl;font-size:.95rem}
-nav .links a{text-decoration:none}
+nav img{height:34px;width:auto;display:block}
+nav .links{display:flex;gap:2.2rem;direction:rtl;font-size:.9rem}
+nav .links a{text-decoration:none;font-weight:600;white-space:nowrap;flex-shrink:0}
 nav .links a:hover,nav .links a[aria-current]{text-decoration:underline;text-underline-offset:4px}
 .head{padding:clamp(2.5rem,6vw,5rem) clamp(1rem,4vw,3rem) 2rem;max-width:1240px;margin:auto}
 .head p{margin:0 0 .6rem;font-size:.9rem;letter-spacing:.02em}
@@ -81,7 +81,8 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--ink);outli
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.4rem clamp(1rem,4vw,3rem);font-size:.85rem;border-top:1px solid var(--ink)}
 @media(max-width:800px){
  nav{flex-wrap:wrap;row-gap:.5rem}
- nav .links{gap:1rem;font-size:.9rem;width:100%;overflow-x:auto}
+ nav{padding:.8rem 1rem}
+ nav .links{gap:1rem;font-size:.85rem;letter-spacing:.04em;width:100%;overflow-x:auto}
  .product,.inspired .in{grid-template-columns:minmax(0,1fr)}
  .info{position:static}
 }
@@ -119,10 +120,14 @@ a.pickup:hover{background:#fff;color:var(--ink)}
 <nav>
   <a href="index.html"><img src="images/logo-1of.png" alt="1OF STUDIO"></a>
   <div class="links">
-    <a href="index.html">בית</a>
+    <a href="index.html#about">אודות</a>
     <a href="index.html#works">עבודות</a>
+    <a href="index.html#catalogs">קטלוגים</a>
     <a href="index.html#workshops">סדנאות</a>
+    <a href="index.html#press">כתבות</a>
     <a href="merch.html" aria-current="page">מרצ׳נדייז</a>
+    <a href="index.html#studio">הסטודיו</a>
+    <a href="index.html#contact">צור קשר</a>
   </div>
 </nav>
 
