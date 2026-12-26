@@ -99,6 +99,10 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
 .shirt li{border-bottom:1px solid var(--hair);padding:.4rem 0}
 .shirt .order{display:inline-block;font-weight:700;background:var(--ink);color:#fff;text-decoration:none;padding:.8rem 1.2rem}
 @media(max-width:800px){.shirt{grid-template-columns:minmax(0,1fr)}}
+.shirtph img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border:1px solid var(--hair)}
+.sw{display:flex;gap:.5rem;margin-top:.6rem}
+.sw button{width:36px;height:36px;border-radius:50%;border:1px solid #bbb;cursor:pointer;padding:0;outline-offset:3px}
+.sw button[aria-pressed=true]{outline:1.5px solid var(--ink)}
 </style>
 </head>
 <body>
@@ -173,9 +177,9 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
     <div><h3>חולצה מודולרית</h3><ul><li>האיור מקדימה</li><li>לוגו קטן במרכז הגב, למעלה</li><li>2 צבעים</li><li>מחיר: בקרוב</li></ul><a class="order" href="#order-form" data-shirt="חולצה מודולרית">להזמנה</a></div>
   </div>
   <div class="shirt">
-    <figure class="print"><img src="images/merch/print-reuse.jpg" alt="איור Re-use"></figure>
+    <figure class="shirtph"><img id="reuse-main" src="images/merch/shirt-reuse-black.jpg" alt="חולצת Re-use שחורה, הגב"><div class="sw" data-group="reuse"><button type="button" data-s="black" aria-label="שחור" style="background:#111" aria-pressed="true"></button><button type="button" data-s="white" aria-label="לבן" style="background:#fff"></button><button type="button" data-s="khaki" aria-label="חאקי" style="background:#B49E80"></button></div><figcaption id="reuse-cap">גב החולצה · שחור</figcaption></figure>
     <figure class="insp"><img src="images/merch/wallart-original.jpg" alt="אומנות הקיר"><figcaption>בהשראת אומנות הקיר</figcaption></figure>
-    <div><h3>חולצת אומנות קיר</h3><ul><li>האיור מאחור</li><li>לוגו בסמל כיס מקדימה</li><li>3 צבעים</li><li>מחיר: בקרוב</li></ul><a class="order" href="#order-form" data-shirt="חולצת אומנות קיר">להזמנה</a></div>
+    <div><h3>חולצת אומנות קיר</h3><ul><li>האיור מאחור</li><li>לוגו בסמל כיס מקדימה</li><li>שחור, לבן, חאקי</li><li>מחיר: בקרוב</li></ul><a class="order" href="#order-form" data-shirt="חולצת אומנות קיר">להזמנה</a></div>
   </div>
 </section>
 
@@ -216,6 +220,12 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
     document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===id));
   }
   document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pick(b.dataset.c);const o=e.target.closest('[data-shirt]');if(o){document.getElementById('o-item').value=o.dataset.shirt;}});
+  const rn={black:'שחור',white:'לבן',khaki:'חאקי'};
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const k=b.dataset.s;
+    document.getElementById('reuse-main').src='images/merch/shirt-reuse-'+k+'.jpg';
+    document.getElementById('reuse-main').alt='חולצת Re-use '+rn[k]+', הגב';
+    document.getElementById('reuse-cap').textContent='גב החולצה · '+rn[k];
+    b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));});
   pick('black');
 
   const form=document.getElementById('order-form'),status=document.getElementById('order-status');
