@@ -100,3 +100,5 @@ nav{padding:1rem 3rem;background:#fff;border-bottom:1px solid var(--bark)}
 }
 @media (max-width:900px){.hero-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hero-piece:nth-child(3){border-left:none}}
 .hero-word{font-family:'Syne',sans-serif;font-weight:700;letter-spacing:-.04em;font-size:clamp(3.6rem,12.4vw,13rem);line-height:.95}
+.about-image img{filter:none !important;object-position:center}
+.workshops-image img{filter:none !important}
