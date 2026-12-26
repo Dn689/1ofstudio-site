@@ -1,0 +1,101 @@
+/* 1OF STUDIO — redesign v2: editorial black & white */
+:root{--linen:#fff;--linen-deep:#fff;--bark:#0E0E0E;--stone:#4A4A4A;--stone-light:#8C8C8C;--border:#0E0E0E;--hair:#D9D9D9}
+body{font-family:'Assistant',sans-serif;font-weight:400;color:var(--bark);background:#fff;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.works-title,.work-name,.about-heading,.studio-heading,.workshops-heading,.contact-heading,.workshop-card-title,.workshop-menu-title,.workshops-subhead,.testimonial-quote,.work-price,.workshop-price,.contact-link,.work-number{font-family:'Assistant',sans-serif !important;font-style:normal}
+em{font-style:normal !important;color:inherit !important}
+.serif{font-family:'Instrument Serif',serif !important;font-weight:400 !important;font-style:italic;letter-spacing:-.01em}
+*{border-radius:0 !important}
+
+/* nav */
+nav{padding:1rem 3rem;background:#fff;border-bottom:1px solid var(--bark)}
+.nav-logo img{height:34px !important;mix-blend-mode:normal;filter:none}
+.nav-links{gap:2.2rem}
+.nav-links a{font-size:.9rem;letter-spacing:0;text-transform:none;color:var(--bark);font-weight:600;position:relative}
+.nav-links a::after{content:'';position:absolute;right:0;bottom:-4px;height:1px;width:0;background:var(--bark);transition:width .25s}
+.nav-links a:hover::after{width:100%}
+
+/* hero */
+.hero{height:auto;min-height:0;display:block;text-align:right;padding:6.2rem 3rem 0;background:#fff}
+.hero-bg,.hero-scroll{display:none}
+.hero-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;padding:1.1rem 0;border-bottom:1px solid var(--bark);font-size:.92rem;line-height:1.5;direction:rtl}
+.hero-meta span:last-child{text-align:left}
+.hero-meta b{font-weight:700}
+.hero-word{direction:ltr;text-align:left;font-size:clamp(4.5rem,14.2vw,15rem);line-height:.86;padding:2.2rem 0 1.6rem;border-bottom:1px solid var(--bark);white-space:nowrap}
+.hero-row{display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:0;direction:rtl;border-bottom:1px solid var(--bark)}
+.hero-row>*{border-left:1px solid var(--bark);min-width:0}
+.hero-row>*:last-child{border-left:none}
+.hero-statement{padding:1.6rem 0 1.6rem 2rem;display:flex;flex-direction:column;justify-content:space-between;gap:2rem}
+.hero-statement p{font-size:1.65rem;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+.link-arrow{font-weight:700;font-size:1rem;color:var(--bark);text-decoration:none;border-bottom:1.5px solid var(--bark);padding-bottom:3px;align-self:flex-start}
+.link-arrow:hover{opacity:.6}
+.hero-piece{display:flex;flex-direction:column;text-decoration:none;color:var(--bark)}
+.hero-piece .img{aspect-ratio:4/5;overflow:hidden;background:#fff}
+.hero-piece img{width:100%;height:100%;object-fit:contain;padding:1rem;transition:transform .6s}
+.hero-piece:hover img{transform:scale(1.04)}
+.hero-piece .cap{display:flex;justify-content:space-between;padding:.8rem 1rem;border-top:1px solid var(--bark);font-size:.9rem}
+.hero-piece .cap b{font-weight:700}
+
+/* section headers */
+.section-label{font-size:.9rem;letter-spacing:0;text-transform:none;color:var(--bark);font-weight:700}
+.section-label::before{width:28px;height:1px;background:var(--bark)}
+.works-header{border-bottom:1px solid var(--bark);padding-bottom:1rem;margin-bottom:3rem}
+.works-title,.about-heading,.studio-heading,.workshops-heading{font-size:clamp(2.4rem,4.6vw,4.2rem);font-weight:800;line-height:1;letter-spacing:-.025em}
+.works-count{font-size:.95rem;letter-spacing:0;text-transform:none;color:var(--bark);font-weight:600}
+.about-body,.work-desc,.workshops-body,.studio-body,.faq-answer,.workshops-policy p,.workshops-policy ul{font-size:1.04rem;line-height:1.8;color:#2b2b2b}
+
+/* about — black block */
+.about{background:var(--bark);min-height:0}
+.about-text{background:var(--bark);color:#fff;padding:6rem 5rem}
+.about-text .section-label{color:#fff}.about-text .section-label::before{background:#fff}
+.about-heading{color:#fff !important}
+.about-body{color:#d6d6d6}
+.about-image img{filter:grayscale(100%) contrast(1.05)}
+
+/* works */
+.works{background:#fff;padding:6rem 3rem}
+.work-item{border-bottom:1px solid var(--bark);margin-bottom:4.5rem;padding-bottom:4.5rem}
+.work-carousel-viewport{background:#fff;outline:1px solid var(--hair)}
+.work-carousel-arrow,.testimonial-arrow{background:#fff;border:1px solid var(--bark);color:var(--bark)}
+.work-carousel-arrow:hover{background:var(--bark);color:#fff}
+.work-carousel-counter,.before-tag{background:var(--bark);color:#fff}
+.work-number{font-size:4.5rem !important;font-weight:800;line-height:1;color:transparent !important;-webkit-text-stroke:1.2px var(--bark);margin-bottom:.6rem}
+.work-name{font-size:2.4rem;font-weight:800;letter-spacing:-.02em}
+.work-details{border-top:1px solid var(--bark)}
+.work-detail{border-bottom:1px solid var(--hair)}
+.detail-label,.workshop-detail-label,.studio-detail-label{color:var(--stone-light);letter-spacing:0;text-transform:none;font-weight:600}
+.work-price{font-weight:800;font-size:1.8rem}
+.sold-badge{background:none;border:1px solid var(--bark);color:var(--bark);letter-spacing:.02em;text-transform:none;font-weight:700}
+.available-badge,.signup-form button,.workshop-inline-signup-btn,.workshops-cta a{background:var(--bark) !important;color:#fff !important;border:1px solid var(--bark) !important;letter-spacing:0 !important;text-transform:none !important;font-weight:700 !important}
+.available-badge:hover,.signup-form button:hover,.workshop-inline-signup-btn:hover,.workshops-cta a:hover{background:#fff !important;color:var(--bark) !important}
+
+/* other sections */
+.catalogs,.press,.workshops,.studio{background:#fff;border-top:1px solid var(--bark)}
+.catalog-card-frame,.press-card-frame{background:#fff;outline:1px solid var(--hair)}
+.catalog-card-title{font-weight:800;font-size:1.5rem}
+.catalog-card-open{color:var(--bark);font-weight:700;letter-spacing:0;text-transform:none;border-bottom:1.5px solid var(--bark)}
+.workshop-card,.workshop-menu-item,.testimonial-card,.media-link,.workshop-signup{background:#fff;border:1px solid var(--bark) !important}
+.workshop-menu-item:hover,.media-link:hover{background:var(--bark);color:#fff}
+.workshops-image img{filter:grayscale(100%)}
+.testimonial-quote{font-weight:600}
+.faq-item summary{font-weight:700}
+.contact{background:var(--bark)}
+.contact-heading{color:#fff;font-weight:800;font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.03em}
+.contact-pre{color:#fff;font-weight:600;letter-spacing:0;text-transform:none}
+.contact-link{color:#fff;font-weight:700}
+.contact-link:hover{opacity:.6}
+.contact-note,.contact-phone,.footer-copy,.footer-legal-links a{color:#8c8c8c}
+
+@media (max-width:900px){
+  nav{padding:.8rem 1.2rem}
+  .nav-links{gap:1rem;overflow-x:auto;white-space:nowrap;max-width:70vw;scrollbar-width:none}
+  .nav-links a{font-size:.85rem}
+  .hero{padding:5rem 1.2rem 0}
+  .hero-meta{grid-template-columns:1fr;gap:.3rem}.hero-meta span:last-child{text-align:right}
+  .hero-word{font-size:17vw;padding:1.4rem 0 1rem}
+  .hero-row{grid-template-columns:1fr 1fr}
+  .hero-statement{grid-column:1/-1;padding:1.4rem 0;border-left:none !important;border-bottom:1px solid var(--bark)}
+  .hero-piece:nth-child(4){display:none}
+  .works{padding:4rem 1.2rem}.about-text{padding:3.5rem 1.2rem}
+  .work-number{font-size:3.2rem !important}
+}
+@media (max-width:900px){.hero-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hero-piece:nth-child(3){border-left:none}}
