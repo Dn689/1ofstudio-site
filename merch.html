@@ -85,6 +85,20 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
  .product,.inspired .in{grid-template-columns:minmax(0,1fr)}
  .info{position:static}
 }
+.shirts{max-width:1240px;margin:0 auto;padding:clamp(3rem,6vw,5rem) clamp(1rem,4vw,3rem);border-top:1px solid var(--ink)}
+.shirts>h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:0 0 .3rem}
+.shirts>p{margin:0 0 2rem}
+.shirt{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) minmax(0,.9fr);gap:1rem;align-items:start;border-top:1px solid var(--hair);padding:1.6rem 0}
+.shirt figure{margin:0}
+.shirt .print{background:#f4f4f2;border:1px solid var(--hair);aspect-ratio:4/3;display:grid;place-items:center;padding:1rem}
+.shirt .print img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.shirt .insp img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.shirt figcaption{font-size:.85rem;margin-top:.4rem;color:#444}
+.shirt h3{margin:0 0 .4rem;font-size:1.3rem}
+.shirt ul{margin:0 0 1rem;padding:0;list-style:none;font-size:.95rem}
+.shirt li{border-bottom:1px solid var(--hair);padding:.4rem 0}
+.shirt .order{display:inline-block;font-weight:700;background:var(--ink);color:#fff;text-decoration:none;padding:.8rem 1.2rem}
+@media(max-width:800px){.shirt{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -112,7 +126,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
     <h2>כובע ג׳ירפה</h2>
     <p class="price">120 ₪</p>
     <p class="desc">כובע כותנה עם רקמה של הג׳ירפה מהסטודיו, יצירה שנבנתה מחומרים בשימוש חוזר.</p>
-    <p class="label">צבע: <b id="color-name">שחור</b></p>
+    <p class="label">צבע הכובע: <b id="color-name">שחור</b></p>
     <div class="swatches" id="swatches"></div>
     <div class="specs">
       <div><span>חומר</span><span>כותנה</span></div>
@@ -120,11 +134,17 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
       <div><span>רקמה</span><span>ג׳ירפה, בחזית</span></div>
     </div>
     <form id="order-form" action="https://formspree.io/f/xeaoppeg" method="POST" data-sheets="https://script.google.com/macros/s/AKfycbyXGR6sOeZF-2c2W2HvKhrrXcxyHxat31UICZINWIGtpiHDdI-BfFaWUZcPU9M7inXdzA/exec">
-      <input type="hidden" name="_subject" value="הזמנה חדשה מהאתר - כובע">
+      <input type="hidden" name="_subject" value="הזמנה חדשה מהאתר - מרצ׳נדייז">
       <input type="hidden" name="צבע" id="color-field" value="שחור">
       <div class="row">
         <input type="text" id="o-name" name="שם" placeholder="שם" required>
         <input type="tel" id="o-phone" name="טלפון" placeholder="טלפון" required>
+      </div>
+      <div class="row">
+        <select id="o-item" name="פריט" aria-label="פריט">
+          <option value="כובע ג׳ירפה">כובע ג׳ירפה</option><option value="חולצת ג׳ירפה">חולצת ג׳ירפה</option><option value="חולצה מודולרית">חולצה מודולרית</option><option value="חולצת אומנות קיר">חולצת אומנות קיר</option>
+        </select>
+        <input type="text" id="o-size" name="מידה וצבע חולצה" placeholder="לחולצה: מידה וצבע">
       </div>
       <div class="row">
         <input type="email" id="o-mail" name="מייל" placeholder="מייל" required>
@@ -136,6 +156,26 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
       <p class="note">אחרי ההזמנה נחזור אליך לתיאום תשלום ומשלוח או איסוף מהסטודיו.</p>
       <p class="status" id="order-status" role="status"></p>
     </form>
+  </div>
+</section>
+
+<section class="shirts" id="shirts">
+  <h2>חולצות</h2>
+  <p>שלושה דגמים, כל אחד בהשראת יצירה מהסטודיו.</p>
+  <div class="shirt">
+    <figure class="print"><img src="images/merch/print-giraffe.jpg" alt="איור One of a kind."></figure>
+    <figure class="insp"><img src="images/merch/giraffe-original.jpg" alt="הג׳ירפה"><figcaption>בהשראת הג׳ירפה</figcaption></figure>
+    <div><h3>חולצת ג׳ירפה</h3><ul><li>האיור מקדימה</li><li>לוגו קטן במרכז הגב, למעלה</li><li>2 צבעים</li><li>מחיר: בקרוב</li></ul><a class="order" href="#order-form" data-shirt="חולצת ג׳ירפה">להזמנה</a></div>
+  </div>
+  <div class="shirt">
+    <figure class="print"><img src="images/merch/print-modular.jpg" alt="איור Modular"></figure>
+    <figure class="insp"><img src="images/merch/modular-original.jpg" alt="הקולקציה המודולרית"><figcaption>בהשראת הקולקציה המודולרית</figcaption></figure>
+    <div><h3>חולצה מודולרית</h3><ul><li>האיור מקדימה</li><li>לוגו קטן במרכז הגב, למעלה</li><li>2 צבעים</li><li>מחיר: בקרוב</li></ul><a class="order" href="#order-form" data-shirt="חולצה מודולרית">להזמנה</a></div>
+  </div>
+  <div class="shirt">
+    <figure class="print"><img src="images/merch/print-reuse.jpg" alt="איור Re-use"></figure>
+    <figure class="insp"><img src="images/merch/wallart-original.jpg" alt="אומנות הקיר"><figcaption>בהשראת אומנות הקיר</figcaption></figure>
+    <div><h3>חולצת אומנות קיר</h3><ul><li>האיור מאחור</li><li>לוגו בסמל כיס מקדימה</li><li>3 צבעים</li><li>מחיר: בקרוב</li></ul><a class="order" href="#order-form" data-shirt="חולצת אומנות קיר">להזמנה</a></div>
   </div>
 </section>
 
@@ -175,7 +215,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
     nm.textContent=c.name;fld.value=c.name;
     document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===id));
   }
-  document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pick(b.dataset.c)});
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pick(b.dataset.c);const o=e.target.closest('[data-shirt]');if(o){document.getElementById('o-item').value=o.dataset.shirt;}});
   pick('black');
 
   const form=document.getElementById('order-form'),status=document.getElementById('order-status');
@@ -185,7 +225,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
     const data=new FormData(form),btn=form.querySelector('button[type=submit]');
     btn.disabled=true;
     const url=form.dataset.sheets;
-    let toSheets=fetch(url,{method:'POST',body:new URLSearchParams(Object.assign({'סדנה':'הזמנת כובע'},Object.fromEntries(data)))})
+    let toSheets=fetch(url,{method:'POST',body:new URLSearchParams(Object.assign({'סדנה':'הזמנת '+document.getElementById('o-item').value},Object.fromEntries(data)))})
       .then(r=>r.text()).then(t=>t.trim()==='ok',()=>false);
     toSheets=Promise.race([toSheets,new Promise(r=>setTimeout(()=>r(false),10000))]);
     toSheets.then(ok=>ok||fetch(form.action,{method:'POST',body:data,headers:{Accept:'application/json'}}).then(r=>r.ok,()=>false))
