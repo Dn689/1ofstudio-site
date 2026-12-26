@@ -104,6 +104,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
 .sw button{width:36px;height:36px;border-radius:50%;border:1px solid #bbb;cursor:pointer;padding:0;outline-offset:3px}
 .sw button[aria-pressed=true]{outline:1.5px solid var(--ink)}
 .head p.where{margin:1rem 0 0;font-size:1.05rem;letter-spacing:0}
+p.buy{font-weight:700;margin:0;padding:.9rem 1rem;border:1px solid var(--ink);display:inline-block}
 </style>
 </head>
 <body>
@@ -120,7 +121,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
 <header class="head">
   <p>מרצ׳נדייז</p>
   <h1>1OF STUDIO</h1>
-  <p class="where">ניתן לרכוש בסטודיו, בגין 34, תל אביב, או להזמין כאן באתר.</p>
+  <p class="where">ניתן לרכוש בסטודיו, בגין 34, תל אביב.</p>
 </header>
 
 <section class="product">
@@ -139,29 +140,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
       <div><span>מידה</span><span>אחת, עם רצועה מתכווננת</span></div>
       <div><span>רקמה</span><span>ג׳ירפה, בחזית</span></div>
     </div>
-    <form id="order-form" action="https://formspree.io/f/xeaoppeg" method="POST" data-sheets="https://script.google.com/macros/s/AKfycbyXGR6sOeZF-2c2W2HvKhrrXcxyHxat31UICZINWIGtpiHDdI-BfFaWUZcPU9M7inXdzA/exec">
-      <input type="hidden" name="_subject" value="הזמנה חדשה מהאתר - מרצ׳נדייז">
-      <input type="hidden" name="צבע" id="color-field" value="שחור">
-      <div class="row">
-        <input type="text" id="o-name" name="שם" placeholder="שם" required>
-        <input type="tel" id="o-phone" name="טלפון" placeholder="טלפון" required>
-      </div>
-      <div class="row">
-        <select id="o-item" name="פריט" aria-label="פריט">
-          <option value="כובע ג׳ירפה">כובע ג׳ירפה</option><option value="חולצת ג׳ירפה">חולצת ג׳ירפה</option><option value="חולצה מודולרית">חולצה מודולרית</option><option value="חולצת אומנות קיר">חולצת אומנות קיר</option>
-        </select>
-        <input type="text" id="o-size" name="מידה וצבע חולצה" placeholder="לחולצה: מידה וצבע">
-      </div>
-      <div class="row">
-        <input type="email" id="o-mail" name="מייל" placeholder="מייל" required>
-        <select id="o-qty" name="כמות" aria-label="כמות">
-          <option value="1">כמות: 1</option><option value="2">כמות: 2</option><option value="3">כמות: 3</option><option value="4">כמות: 4</option>
-        </select>
-      </div>
-      <button class="btn" type="submit">להזמנה</button>
-      <p class="note">אחרי ההזמנה נחזור אליך לתיאום תשלום ומשלוח, או לאיסוף מהסטודיו בבגין 34, תל אביב.</p>
-      <p class="status" id="order-status" role="status"></p>
-    </form>
+    <p class="buy">ניתן לרכוש בסטודיו, בגין 34, תל אביב.</p>
   </div>
 </section>
 
@@ -171,17 +150,17 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
   <div class="shirt">
     <figure class="shirtph"><img id="giraffe-main" src="images/merch/shirt-giraffe-black.jpg" alt="חולצת ג׳ירפה שחורה, חזית"><div class="sw" data-group="giraffe" data-side="חזית החולצה"><button type="button" data-s="black" aria-label="שחור" style="background:#111" aria-pressed="true"></button><button type="button" data-s="white" aria-label="לבן" style="background:#fff"></button></div><figcaption id="giraffe-cap">חזית החולצה · שחור</figcaption></figure>
     <figure class="insp"><img src="images/merch/giraffe-original.jpg" alt="הג׳ירפה"><figcaption>בהשראת הג׳ירפה</figcaption></figure>
-    <div><h3>חולצת ג׳ירפה</h3><ul><li>האיור מקדימה</li><li>לוגו קטן במרכז הגב, למעלה</li><li>שחור, לבן</li><li>מחיר: בקרוב</li></ul><a class="order" href="#order-form" data-shirt="חולצת ג׳ירפה">להזמנה</a></div>
+    <div><h3>חולצת ג׳ירפה</h3><ul><li>האיור מקדימה</li><li>לוגו קטן במרכז הגב, למעלה</li><li>שחור, לבן</li><li>מחיר: בקרוב</li></ul><p class="buy">ניתן לרכוש בסטודיו, בגין 34, תל אביב.</p></div>
   </div>
   <div class="shirt">
     <figure class="shirtph"><img id="modular-main" src="images/merch/shirt-modular-cream.jpg" alt="חולצה מודולרית, חזית"><div class="sw" data-group="modular" data-side="חזית החולצה"><button type="button" data-s="cream" aria-label="שמנת" style="background:#F1EDE2" aria-pressed="true"></button><button type="button" data-s="navy" aria-label="כחול כהה" style="background:#1F2F5C"></button></div><figcaption id="modular-cap">חזית החולצה · שמנת</figcaption></figure>
     <figure class="insp"><img src="images/merch/modular-original.jpg" alt="הקולקציה המודולרית"><figcaption>בהשראת הקולקציה המודולרית</figcaption></figure>
-    <div><h3>חולצה מודולרית</h3><ul><li>האיור מקדימה</li><li>לוגו קטן במרכז הגב, למעלה</li><li>שמנת, כחול כהה</li><li>מחיר: בקרוב</li></ul><a class="order" href="#order-form" data-shirt="חולצה מודולרית">להזמנה</a></div>
+    <div><h3>חולצה מודולרית</h3><ul><li>האיור מקדימה</li><li>לוגו קטן במרכז הגב, למעלה</li><li>שמנת, כחול כהה</li><li>מחיר: בקרוב</li></ul><p class="buy">ניתן לרכוש בסטודיו, בגין 34, תל אביב.</p></div>
   </div>
   <div class="shirt">
     <figure class="shirtph"><img id="reuse-main" src="images/merch/shirt-reuse-black.jpg" alt="חולצת Re-use שחורה, הגב"><div class="sw" data-group="reuse" data-side="גב החולצה"><button type="button" data-s="black" aria-label="שחור" style="background:#111" aria-pressed="true"></button><button type="button" data-s="white" aria-label="לבן" style="background:#fff"></button><button type="button" data-s="khaki" aria-label="חאקי" style="background:#B49E80"></button></div><figcaption id="reuse-cap">גב החולצה · שחור</figcaption></figure>
     <figure class="insp"><img src="images/merch/wallart-original.jpg" alt="אומנות הקיר"><figcaption>בהשראת אומנות הקיר</figcaption></figure>
-    <div><h3>חולצת אומנות קיר</h3><ul><li>האיור מאחור</li><li>לוגו בסמל כיס מקדימה</li><li>שחור, לבן, חאקי</li><li>מחיר: בקרוב</li></ul><a class="order" href="#order-form" data-shirt="חולצת אומנות קיר">להזמנה</a></div>
+    <div><h3>חולצת אומנות קיר</h3><ul><li>האיור מאחור</li><li>לוגו בסמל כיס מקדימה</li><li>שחור, לבן, חאקי</li><li>מחיר: בקרוב</li></ul><p class="buy">ניתן לרכוש בסטודיו, בגין 34, תל אביב.</p></div>
   </div>
 </section>
 
@@ -211,17 +190,17 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
     {id:'rose',name:'ורוד עתיק',hex:'#C0606A'},
     {id:'blue',name:'כחול',hex:'#3F6F9F'}
   ];
-  const main=document.getElementById('cap-main'),nm=document.getElementById('color-name'),fld=document.getElementById('color-field');
+  const main=document.getElementById('cap-main'),nm=document.getElementById('color-name');
   const th=document.getElementById('thumbs'),sw=document.getElementById('swatches');
   th.innerHTML=caps.map(c=>`<button type="button" data-c="${c.id}" aria-label="${c.name}"><img src="images/merch/cap-${c.id}.jpg" alt=""></button>`).join('');
   sw.innerHTML=caps.map(c=>`<button type="button" data-c="${c.id}" aria-label="${c.name}" style="background:${c.hex}"></button>`).join('');
   function pick(id){
     const c=caps.find(x=>x.id===id);if(!c)return;
     main.src='images/merch/cap-'+c.id+'.jpg';main.alt='כובע 1OF STUDIO '+c.name+' עם רקמת ג׳ירפה';
-    nm.textContent=c.name;fld.value=c.name;
+    nm.textContent=c.name;
     document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===id));
   }
-  document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pick(b.dataset.c);const o=e.target.closest('[data-shirt]');if(o){document.getElementById('o-item').value=o.dataset.shirt;}});
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pick(b.dataset.c);});
   const rn={black:'שחור',white:'לבן',khaki:'חאקי',cream:'שמנת',navy:'כחול כהה'};
   document.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const k=b.dataset.s,w=b.parentNode,g=w.dataset.group,img=document.getElementById(g+'-main');
     img.src='images/merch/shirt-'+g+'-'+k+'.jpg';
@@ -229,29 +208,6 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
     w.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));});
   pick('black');
 
-  const form=document.getElementById('order-form'),status=document.getElementById('order-status');
-  let fired=false;
-  form.addEventListener('submit',e=>{
-    e.preventDefault();
-    const data=new FormData(form),btn=form.querySelector('button[type=submit]');
-    btn.disabled=true;
-    const url=form.dataset.sheets;
-    let toSheets=fetch(url,{method:'POST',body:new URLSearchParams(Object.assign({'סדנה':'הזמנת '+document.getElementById('o-item').value},Object.fromEntries(data)))})
-      .then(r=>r.text()).then(t=>t.trim()==='ok',()=>false);
-    toSheets=Promise.race([toSheets,new Promise(r=>setTimeout(()=>r(false),10000))]);
-    toSheets.then(ok=>ok||fetch(form.action,{method:'POST',body:data,headers:{Accept:'application/json'}}).then(r=>r.ok,()=>false))
-    .then(ok=>{
-      if(ok){
-        form.reset();pick('black');
-        form.querySelectorAll('input,select,button,.note').forEach(el=>el.style.display='none');
-        status.textContent='תודה! קיבלנו את ההזמנה ונחזור אליך בהקדם.';
-        if(!fired){fired=true;if(typeof fbq==='function')fbq('track','Lead');}
-      }else{
-        btn.disabled=false;
-        status.textContent='משהו השתבש בשליחה. אפשר לנסות שוב, או לכתוב ל־Dn1ofstudio@gmail.com.';
-      }
-    });
-  });
 }
 </script>
 <style>.wa-fab{position:fixed;bottom:22px;left:22px;z-index:200;display:flex;align-items:center;gap:.5rem;background:#0E0E0E;color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:.75rem 1.1rem;border:1px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}.wa-fab:hover{background:#fff;color:#0E0E0E;border-color:#0E0E0E}@media (max-width:600px){.wa-fab span{display:none}.wa-fab{padding:.8rem}}</style>
