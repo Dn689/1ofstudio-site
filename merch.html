@@ -172,9 +172,9 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
     <div><h3>חולצת ג׳ירפה</h3><ul><li>האיור מקדימה</li><li>לוגו קטן במרכז הגב, למעלה</li><li>שחור, לבן</li><li>מחיר: בקרוב</li></ul><a class="order" href="#order-form" data-shirt="חולצת ג׳ירפה">להזמנה</a></div>
   </div>
   <div class="shirt">
-    <figure class="print"><img src="images/merch/print-modular.jpg" alt="איור Modular"></figure>
+    <figure class="shirtph"><img id="modular-main" src="images/merch/shirt-modular-cream.jpg" alt="חולצה מודולרית, חזית"><div class="sw" data-group="modular" data-side="חזית החולצה"><button type="button" data-s="cream" aria-label="שמנת" style="background:#F1EDE2" aria-pressed="true"></button><button type="button" data-s="navy" aria-label="כחול כהה" style="background:#1F2F5C"></button></div><figcaption id="modular-cap">חזית החולצה · שמנת</figcaption></figure>
     <figure class="insp"><img src="images/merch/modular-original.jpg" alt="הקולקציה המודולרית"><figcaption>בהשראת הקולקציה המודולרית</figcaption></figure>
-    <div><h3>חולצה מודולרית</h3><ul><li>האיור מקדימה</li><li>לוגו קטן במרכז הגב, למעלה</li><li>2 צבעים</li><li>מחיר: בקרוב</li></ul><a class="order" href="#order-form" data-shirt="חולצה מודולרית">להזמנה</a></div>
+    <div><h3>חולצה מודולרית</h3><ul><li>האיור מקדימה</li><li>לוגו קטן במרכז הגב, למעלה</li><li>שמנת, כחול כהה</li><li>מחיר: בקרוב</li></ul><a class="order" href="#order-form" data-shirt="חולצה מודולרית">להזמנה</a></div>
   </div>
   <div class="shirt">
     <figure class="shirtph"><img id="reuse-main" src="images/merch/shirt-reuse-black.jpg" alt="חולצת Re-use שחורה, הגב"><div class="sw" data-group="reuse" data-side="גב החולצה"><button type="button" data-s="black" aria-label="שחור" style="background:#111" aria-pressed="true"></button><button type="button" data-s="white" aria-label="לבן" style="background:#fff"></button><button type="button" data-s="khaki" aria-label="חאקי" style="background:#B49E80"></button></div><figcaption id="reuse-cap">גב החולצה · שחור</figcaption></figure>
@@ -220,7 +220,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
     document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===id));
   }
   document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pick(b.dataset.c);const o=e.target.closest('[data-shirt]');if(o){document.getElementById('o-item').value=o.dataset.shirt;}});
-  const rn={black:'שחור',white:'לבן',khaki:'חאקי'};
+  const rn={black:'שחור',white:'לבן',khaki:'חאקי',cream:'שמנת',navy:'כחול כהה'};
   document.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const k=b.dataset.s,w=b.parentNode,g=w.dataset.group,img=document.getElementById(g+'-main');
     img.src='images/merch/shirt-'+g+'-'+k+'.jpg';
     document.getElementById(g+'-cap').textContent=w.dataset.side+' · '+rn[k];
