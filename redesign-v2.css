@@ -122,3 +122,15 @@ nav{padding:1rem 3rem;background:#fff;border-bottom:1px solid var(--bark)}
   nav#nav .nav-links{width:100% !important;flex:0 0 100% !important;max-width:100% !important;overflow-x:auto;justify-content:flex-start;gap:1rem;scrollbar-width:none;padding-bottom:2px}
   nav#nav .nav-links::-webkit-scrollbar{display:none}
 }
+
+/* mobile header: full menu in two rows, centered intro */
+@media (max-width:600px){
+  nav#nav .nav-links{display:grid !important;grid-template-columns:repeat(4,auto);justify-content:space-between;row-gap:.55rem;column-gap:.6rem;overflow:visible;padding-bottom:0}
+  nav#nav .nav-links li{text-align:center}
+  nav#nav .nav-links a{font-size:.88rem;white-space:nowrap}
+  .hero-meta{grid-template-columns:1fr;gap:.15rem;text-align:center;padding:1rem 0}
+  .hero-meta span,.hero-meta span:last-child{text-align:center}
+  .hero-meta span:first-child{font-weight:700;font-size:1rem}
+  .hero-meta span:last-child{font-size:.8rem;letter-spacing:.06em;color:#8c8c8c}
+}
+@media (max-width:600px){.hero{padding-top:8.2rem}}
