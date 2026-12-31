@@ -136,3 +136,5 @@ nav{padding:1rem 3rem;background:#fff;border-bottom:1px solid var(--bark)}
 /* smaller studio name */
 .hero-word{font-size:clamp(2.2rem,6vw,6.5rem);padding:2rem 0 1.8rem}
 @media (max-width:900px){.hero-word{font-size:8vw;padding:1.2rem 0 1rem}}
+.hero-word{font-size:clamp(2rem,4.2vw,4.5rem);padding:1.8rem 0 1.6rem}
+@media (max-width:900px){.hero-word{font-size:7vw;padding:1.1rem 0 .9rem}}
