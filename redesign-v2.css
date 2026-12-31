@@ -131,3 +131,8 @@ nav{padding:1rem 3rem;background:#fff;border-bottom:1px solid var(--bark)}
   .hero-meta span:last-child{font-size:.8rem;letter-spacing:.06em;color:#8c8c8c}
 }
 @media (max-width:600px){.hero{padding-top:6.8rem}}
+/* desktop intro row: middle item centered, outer items on the edges */
+.hero-meta span:nth-child(2){text-align:center}
+/* smaller studio name */
+.hero-word{font-size:clamp(2.2rem,6vw,6.5rem);padding:2rem 0 1.8rem}
+@media (max-width:900px){.hero-word{font-size:8vw;padding:1.2rem 0 1rem}}
